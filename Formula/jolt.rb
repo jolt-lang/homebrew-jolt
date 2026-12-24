@@ -5,19 +5,19 @@ class Jolt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jolt-lang/jolt/releases/download/v0.8.35/jolt-v0.8.35-aarch64-macos.tar.gz"
-      sha256 "d451ed3738211fd3c03f8cf1cdbf20eaa6d5b6779ec39b6adfc023dc04807b41"
+      url "https://github.com/jolt-lang/jolt/releases/download/v0.8.36/jolt-v0.8.36-aarch64-macos.tar.gz"
+      sha256 "9ee0c1b37a1ef4cbcfd8149e7e483b3132d8dc9223a768314b10dd10bd49d585"
     end
     on_intel do
-      url "https://github.com/jolt-lang/jolt/releases/download/v0.8.35/jolt-v0.8.35-x86_64-macos.tar.gz"
-      sha256 "e1845a25c2a7696664b1ebe16142fd708a203476f9cb605b92347e34812cb6d1"
+      url "https://github.com/jolt-lang/jolt/releases/download/v0.8.36/jolt-v0.8.36-x86_64-macos.tar.gz"
+      sha256 "35724d9a370575e4843d1b37a5ff133be5d32cbdc34844d407738bf1884e1403"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jolt-lang/jolt/releases/download/v0.8.35/jolt-v0.8.35-x86_64-linux.tar.gz"
-      sha256 "774b9df94720c9949cd8c3a4587c620b8d18098df4c29ff9a61dbb41f49e620f"
+      url "https://github.com/jolt-lang/jolt/releases/download/v0.8.36/jolt-v0.8.36-x86_64-linux.tar.gz"
+      sha256 "5ae885558072d61df2d60ddd657220524473d2cefd760dbe4b0788d7ce58e9fa"
     end
   end
 
